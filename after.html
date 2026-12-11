@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Oak &amp; Crumb bakery: fresh bread and pastries</title><meta name="description" content="Neighbourhood bakery: sourdough, pastries and custom cakes. Order online and pick up today.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:#2b2118;background:#fbf6ef}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;background:#2b2118;color:#fbf6ef}
+.logo{font-size:22px;font-weight:bold}
+nav a{color:#fbf6ef;text-decoration:none;margin-left:18px;font-family:Arial,sans-serif;font-size:15px}
+main{max-width:1100px;margin:0 auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:48px 0}
+.hero h1{font-size:46px;line-height:1.1;margin:0 0 14px}
+.hero p{font-family:Arial,sans-serif;font-size:17px;line-height:1.5;margin:0 0 22px}
+.hero img{width:100%;border-radius:16px;display:block}
+.btn{display:inline-block;border:0;cursor:pointer;color:#fff;padding:14px 22px;border-radius:8px;font-family:Arial,sans-serif;text-decoration:none;font-size:16px;min-height:44px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:40px}
+.card{background:#fff;border-radius:12px;padding:20px;font-family:Arial,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+
+form{background:#fff;border-radius:12px;padding:24px;margin-bottom:48px;font-family:Arial,sans-serif;max-width:520px}
+form h2{font-family:Georgia,serif;margin-top:0}
+.field{margin-bottom:14px}label{display:block;font-size:15px;margin-bottom:4px}
+input,select{width:100%;padding:10px;border:1px solid #8a7b6c;border-radius:6px;font-size:16px}
+footer{padding:24px;text-align:center;font-family:Arial,sans-serif;font-size:14px}
+@media (max-width:700px){header{flex-wrap:wrap;gap:8px}nav a{margin:0 14px 0 0}.hero,.cards{grid-template-columns:1fr}.hero h1{font-size:34px}}
+.btn{background:#a84f1c}
+.btn:hover{background:#8f4216}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1a5fb4;outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px;z-index:9}
+.skip:focus{left:8px;top:8px}
+.banner{background:#fff3cd;padding:8px 24px;font:14px Arial;color:#2b2118}
+.tabs{display:flex;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.tab{padding:10px 16px;border:1px solid #a84f1c;border-radius:6px;background:#fff;font:16px Arial;color:#2b2118;cursor:pointer;min-height:44px}
+.tab[aria-pressed=true]{background:#2b2118;color:#fff}
+</style></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="banner" aria-label="Notice">LEARNING PROJECT: accessibility fixes applied to the "before" page.</aside>
+<header><div class="logo">Oak &amp; Crumb</div><nav aria-label="Main"><a href="#">Menu</a><a href="#">Catering</a><a href="#">Visit us</a><a href="#order">Order</a></nav></header>
+<main id="main"><section class="hero"><div><h1>Fresh bread, baked every morning</h1><p>Sourdough, pastries and cakes from a small neighbourhood bakery. Order online and pick up today.</p><a class="btn" href="#order">Order for pickup</a></div><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23e8c9a0'/><stop offset='.6' stop-color='%23c2652a'/><stop offset='1' stop-color='%237a3f1c'/></linearGradient></defs><rect width='400' height='300' fill='url(%23g)'/></svg>" alt="Loaf of sourdough bread (illustration)" width="400" height="300"></section>
+<section class="cards" aria-label="What we bake"><div class="card"><h2 style="font-size:1.17em;margin:0 0 8px">Sourdough</h2>48-hour fermentation, crisp crust.</div><div class="card"><h2 style="font-size:1.17em;margin:0 0 8px">Pastries</h2>Butter croissants and cinnamon rolls.</div><div class="card"><h2 style="font-size:1.17em;margin:0 0 8px">Cakes</h2>Custom cakes with 2 days' notice.</div></section>
+<form id="order" onsubmit="return false"><h2>Order for pickup</h2>
+<div class="field"><label for="n">Your name</label><input id="n" type="text" autocomplete="name"></div>
+<div class="field"><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+<div class="field"><label for="p">Product</label><select id="p"><option>Sourdough</option><option>Pastries</option><option>Cakes</option></select></div>
+<button class="btn" type="submit">Send order</button></form></main>
+<footer>© Oak &amp; Crumb demo bakery</footer>
+</body></html>

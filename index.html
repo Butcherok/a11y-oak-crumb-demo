@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accessibility fix: before/after (learning project)</title><meta name="description" content="Learning project: WCAG fixes on a demo bakery page, axe and Lighthouse before/after.">
+<style>body{font:16px/1.5 Arial,sans-serif;max-width:900px;margin:0 auto;padding:16px;color:#222}img{max-width:100%;border:1px solid #ccc}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px;text-align:left}.note{background:#fff3cd;padding:10px}</style></head><body><main>
+<p class="note"><strong>Learning project.</strong> Demo page, not a client job. The "before" page has accessibility bugs added on purpose.</p>
+<h1>Accessibility fix: before and after</h1>
+<p>Demo page: Oak &amp; Crumb bakery (fictional). Tools: axe-core, Lighthouse (3 runs, same result), manual keyboard check.</p>
+<h2>Result</h2>
+<table><tr><th></th><th>Before</th><th>After</th></tr>
+<tr><td>axe violations (WCAG 2.1 A/AA + best practice)</td><td>24</td><td>0</td></tr>
+<tr><td>Lighthouse accessibility</td><td>59</td><td>100</td></tr>
+<tr><td>Lighthouse SEO</td><td>82</td><td>100</td></tr>
+<tr><td>Keyboard tab stops</td><td>6 (button and order form button unreachable)</td><td>10 (all controls)</td></tr></table>
+<h2>Problems found</h2>
+<table><tr><th>axe rule</th><th>Impact</th><th>Elements</th><th>Meaning</th></tr><tr><td>color-contrast</td><td>serious</td><td>14</td><td>Elements must meet minimum color contrast ratio thresholds</td></tr><tr><td>html-has-lang</td><td>serious</td><td>1</td><td><html> element must have a lang attribute</td></tr><tr><td>image-alt</td><td>critical</td><td>1</td><td>Images must have alternative text</td></tr><tr><td>landmark-one-main</td><td>moderate</td><td>1</td><td>Document should have one main landmark</td></tr><tr><td>page-has-heading-one</td><td>moderate</td><td>1</td><td>Page should contain a level-one heading</td></tr><tr><td>region</td><td>moderate</td><td>5</td><td>All page content should be contained by landmarks</td></tr><tr><td>select-name</td><td>critical</td><td>1</td><td>Select element must have an accessible name</td></tr></table>
+<p>Also found manually: the "Order for pickup" and "Send order" controls were plain <code>div</code> elements, so keyboard users could not reach or activate them.</p>
+<h2>Fixes</h2><ul><li>Added <code>lang="en"</code>, <code>&lt;main&gt;</code>, one <code>&lt;h1&gt;</code> and a logical heading order, plus a skip link.</li><li>Alt text for the image; real <code>&lt;label&gt;</code> for every form field.</li><li>Fake buttons replaced with a real link and <code>&lt;button&gt;</code>; visible focus outline.</li><li>Text and button colours raised to at least 4.5:1 contrast.</li><li>Added meta description (SEO bonus).</li></ul>
+<h2>Screenshots</h2><h3>Before</h3><img src="before.png" alt="Before: page with low-contrast text"><h3>After</h3><img src="after.png" alt="After: same page with readable contrast"><h3>After: keyboard focus</h3><img src="after-keyboard-focus.png" alt="Visible focus outline on a form field">
+<h2>Source</h2><p><a href="before.html">before.html</a> · <a href="after.html">after.html</a></p>
+</main></body></html>

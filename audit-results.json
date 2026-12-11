@@ -1,0 +1,118 @@
+{
+ "before": {
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "nodes": 14,
+    "help": "Elements must meet minimum color contrast ratio thresholds"
+   },
+   {
+    "id": "html-has-lang",
+    "impact": "serious",
+    "nodes": 1,
+    "help": "<html> element must have a lang attribute"
+   },
+   {
+    "id": "image-alt",
+    "impact": "critical",
+    "nodes": 1,
+    "help": "Images must have alternative text"
+   },
+   {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "Document should have one main landmark"
+   },
+   {
+    "id": "page-has-heading-one",
+    "impact": "moderate",
+    "nodes": 1,
+    "help": "Page should contain a level-one heading"
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "nodes": 5,
+    "help": "All page content should be contained by landmarks"
+   },
+   {
+    "id": "select-name",
+    "impact": "critical",
+    "nodes": 1,
+    "help": "Select element must have an accessible name"
+   }
+  ],
+  "axeTotal": 24,
+  "tabStops": [
+   "a:Menu",
+   "a:Catering",
+   "a:Visit us",
+   "a:Order",
+   "input:",
+   "select:SourdoughPastriesCak",
+   "body"
+  ],
+  "lhFailed": [
+   "color-contrast",
+   "html-has-lang",
+   "image-alt",
+   "landmark-one-main",
+   "select-name",
+   "meta-description"
+  ],
+  "lighthouse": [
+   {
+    "accessibility": 59,
+    "best-practices": 100,
+    "seo": 82
+   },
+   {
+    "accessibility": 59,
+    "best-practices": 100,
+    "seo": 82
+   },
+   {
+    "accessibility": 59,
+    "best-practices": 100,
+    "seo": 82
+   }
+  ]
+ },
+ "after": {
+  "axe": [],
+  "axeTotal": 0,
+  "tabStops": [
+   "a:Skip to content",
+   "a:Menu",
+   "a:Catering",
+   "a:Visit us",
+   "a:Order",
+   "a:Order for pickup",
+   "input:n",
+   "input:e",
+   "select:SourdoughPastriesCak",
+   "button:Send order",
+   "body"
+  ],
+  "lhFailed": [],
+  "lighthouse": [
+   {
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   {
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   {
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   }
+  ]
+ }
+}
